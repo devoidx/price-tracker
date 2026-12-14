@@ -31,7 +31,7 @@ services:
       POSTGRES_PASSWORD: tracker
       POSTGRES_DB: pricetracker
     ports:
-      - "5432:5432"
+      - "127.0.0.1:5432:5432"
     volumes:
       - pgdata:/var/lib/postgresql/data
       - ./backend/db/init.sql:/docker-entrypoint-initdb.d/init.sql
